@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10151c">
+  <meta name="description" content="Original, structured Class 11 JEE Main notes with short pointers, formula sheets, derivations, practice and previous papers.">
+  <title>RankNotes · Class 11 JEE Main</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <button class="icon-button mobile-only" id="menuToggle" aria-label="Open chapters">☰</button>
+    <a class="brand" id="homeLink" href="#home" aria-label="RankNotes home"><span class="brand-mark">R</span><span>rank<span class="brand-accent">notes</span></span></a>
+    <div class="top-context"><span class="dot"></span> Class 11 · JEE Main 2027 syllabus map</div>
+    <label class="searchbox"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Search topic/formula · press Enter" autocomplete="off"><kbd>/</kbd></label>
+    <button class="icon-button" id="themeToggle" aria-label="Switch colour theme" title="Switch colour theme">◐</button>
+  </header>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="side-top">
+        <div class="side-label">YOUR STUDY MAP</div>
+        <div class="progress-row"><span>Chapter progress</span><b id="progressText">0 / 36</b></div>
+        <div class="progress-track"><i id="progressBar"></i></div>
+      </div>
+      <nav class="main-nav" aria-label="Main sections">
+        <button class="nav-link active" data-view="notes"><span>▤</span> Chapter notes</button>
+        <button class="nav-link" data-view="papers"><span>▦</span> JEE Main papers <small>2017–26</small></button>
+      </nav>
+      <div class="subject-filters" role="group" aria-label="Filter chapters by subject">
+        <button class="subject-chip selected" data-subject="all">All</button>
+        <button class="subject-chip" data-subject="Physics">Physics</button>
+        <button class="subject-chip" data-subject="Chemistry">Chemistry</button>
+        <button class="subject-chip" data-subject="Mathematics">Maths</button>
+      </div>
+      <div class="chapter-list" id="chapterList" aria-label="Chapters"></div>
+      <div class="sidebar-note">Short pointers · worked steps · quick recall</div>
+    </aside>
+
+    <main class="main-content" id="mainContent">
+      <section id="notesView" class="view">
+        <div class="crumbs"><span>Class 11</span><span>›</span><span id="crumbSubject">Physics</span><span>›</span><b id="crumbChapter">Units and Measurements</b></div>
+        <div class="chapter-heading">
+          <div><div class="eyebrow" id="chapterEyebrow">PHYSICS · UNIT 1</div><h1 id="chapterTitle">Units and Measurements</h1><p id="chapterIntro"></p></div>
+          <button class="complete-button" id="completeButton"><span>✓</span> Mark chapter complete</button>
+        </div>
+        <div class="chapter-toolbar"><div class="page-tabs" id="pageTabs" aria-label="Note pages"></div><div class="page-count" id="pageCount"></div></div>
+        <div class="study-tabs" role="tablist" aria-label="Chapter study tools">
+          <button class="study-tab active" data-panel="lesson">Notes</button>
+          <button class="study-tab" data-panel="formulas">Formula sheet <span id="formulaCount"></span></button>
+          <button class="study-tab" data-panel="derivations">Derivations</button>
+          <button class="study-tab" data-panel="practice">Practice <span id="practiceCount"></span></button>
+        </div>
+        <div id="lessonPanel" class="panel"></div>
+        <div id="formulasPanel" class="panel hidden"></div>
+        <div id="derivationsPanel" class="panel hidden"></div>
+        <div id="practicePanel" class="panel hidden"></div>
+        <div class="page-navigation"><button id="previousPage" class="secondary-button">← Previous</button><span id="bottomPageCount"></span><button id="nextPage" class="primary-button">Next pointer →</button></div>
+        <div class="syllabus-footnote">Independent study resource. Notes are original summaries; check the current <a href="https://jeemain.nta.nic.in/document/syllabus-2027/" target="_blank" rel="noreferrer">official NTA syllabus</a> for exact coverage.</div>
+      </section>
+
+      <section id="papersView" class="view hidden">
+        <div class="crumbs"><span>Class 11</span><span>›</span><b>JEE Main papers</b></div>
+        <div class="papers-hero"><div class="eyebrow">PRACTICE FROM REAL EXAMS</div><h1>Previous-year papers</h1><p>Browse JEE Main papers from the last ten completed exam years. Recent papers are linked to NTA pages where available; archived-year links may point to a paper archive.</p></div>
+        <div class="paper-tools"><label class="searchbox paper-search"><span>⌕</span><input id="paperSearch" type="search" placeholder="Find a year"></label><div class="paper-filter"><button class="paper-filter-btn active" data-paper-filter="all">All years</button><button class="paper-filter-btn" data-paper-filter="recent">Official NTA</button></div></div>
+        <div class="paper-grid" id="paperGrid"></div>
+        <div class="paper-note"><b>Study tip</b><span>Attempt a full paper with a timer first. Check the answer key after your attempt, then log the topics and mistakes you need to revisit. Older papers may follow a different exam pattern.</span></div>
+      </section>
+      <section id="homeView" class="view hidden"><div class="home-hero"><div class="eyebrow">YOUR CLASS 11 STUDY SPACE</div><h1>Build understanding,<br><span>one pointer at a time.</span></h1><p>Chapter-wise notes, formula sheets, step-by-step derivations and practice—made for active revision.</p><button class="primary-button" id="startStudy">Open Units and Measurements →</button></div></section>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
